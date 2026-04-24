@@ -25,7 +25,7 @@ A Django-based web application that performs **human activity recognition from v
 ## ⚙️ How to Run
 
 1. Clone the repository:
-   git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+   git clone https://github.com/aparna2842/human-action-recognition
 
 2. Navigate to project:
    cd human-action-recognition
